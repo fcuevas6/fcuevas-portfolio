@@ -3,7 +3,7 @@ import React from "react";
 
 export default function ProjectCard({ reverse, ...props }) {
   return (
-    <div className={`flex flex-col md:flex-row${reverse ? '-reverse' : ''} lg:m-12 shadow-lg rounded-[1.1rem] lg:gap-6`}>
+    <div className={`flex flex-col md:flex-row ${reverse ? 'md:flex-row-reverse' : ''} lg:m-12 shadow-lg rounded-[1.1rem] lg:gap-6`}>
         <div className="min-w-[50%] hover:grayscale hover:scale-105 transition-transform">
           <a href={props.liveLink} target="_blank" rel="noopener noreferrer">
             <img src={props.img} alt={props.alt} className="rounded-[1rem] border-1 border-gray-200"/>
