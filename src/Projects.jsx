@@ -46,6 +46,7 @@ export default function Projects() {
                 title="Surgery Status Board"
                 img={surgeryStatusBoardImg}
                 alt="Surgery Status Board Screenshot"
+                reverse={true}
                 description="
                 Created a real-time surgical status dashboard 
                 to enhance hospital communication with patients’ families and streamline patient intake. 

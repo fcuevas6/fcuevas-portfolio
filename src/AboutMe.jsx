@@ -4,7 +4,7 @@ import franciscoImg2 from './assets/francisco-2.JPG';
 export default function AboutMe() {
   return (
     <section className="px-4 lg:py-18 py-8 bg-neutral-800">
-        <h3 className="font-bold lg:text-5xl text-3xl lg:px-12 lg:py-4 py-6 text-neutral-100">About Me</h3>
+        <h3 className="font-bold lg:text-5xl text-3xl lg:px-12 py-4 text-neutral-100">About Me</h3>
         <div className="lg:flex lg:gap-12 lg:m-12 justify-center items-center">
             <div className="min-w-[12rem] lg:min-w-[36rem]">
                 <img src={franciscoImg2} alt="Francisco Cuevas" className="rounded-lg  shadow-lg shadow-black/30"/>
@@ -12,20 +12,24 @@ export default function AboutMe() {
             <div>
                 <p className="text-4xl py-4 text-neutral-100">Hello there! 👋</p>
                 <p className="text-md py-4 text-neutral-100">
-                    I am Francisco Cuevas Coria, a front-end developer with a background 
-                    in graphic design and digital marketing. My design experience provides 
-                    me with a strong foundation in visual communication and user experience, 
-                    which I now apply to building responsive, accessible, and performance-driven websites.
+                   My name is Francisco and I am a frontend-focused full-stack developer with strong ownership 
+                   of React architecture, TypeScript, and API-driven user interfaces. I build production applications 
+                   with complex state, role-based access, and accessible, performance-optimized design.
                 </p>
-                <p className="text-md pb-4 text-neutral-100">
-                    My technical expertise includes HTML, CSS, JavaScript, and React, along with 
-                    experience using TailwindCSS for modern styling, GitHub for version control, 
-                    and Figma for design collaboration. I am committed to creating interfaces that 
-                    balance clean design with reliable functionality, ensuring a seamless experience 
-                    across devices. I thrive in collaborative environments, adapt quickly to new 
-                    technologies, and focus on producing solutions that meet both user needs and 
-                    organizational goals with precision and efficiency.
+                <p className="text-md py-4 text-neutral-100">
+                    While my strength is frontend engineering, I’m comfortable working across the stack — integrating 
+                    REST APIs, navigating Next.js server/client boundaries, and implementing authentication and SQL-backed 
+                    data models using Supabase.
                 </p>
+                <p className="text-md py-4 text-neutral-100">
+                    I’ve shipped applications across nonprofit, healthcare, and SaaS contexts, collaborating in issue-driven 
+                    teams and owning features from design through deployment.
+                </p>
+                <p className="text-md py-4 text-neutral-100">
+                    I do my best work on teams that value frontend quality and appreciate engineers who understand how data, 
+                    APIs, and authorization shape the user experience.
+                </p>
+
             </div>
         </div>
     </section>
